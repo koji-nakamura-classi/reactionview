@@ -156,6 +156,7 @@ module SnapshotUtils
     content_hash = Digest::MD5.hexdigest(source || "#{source.class}-#{source.inspect}")
 
     test_name = sanitize_name_for_filesystem(name)
+    puts "DEBUG!!!: test_name=#{test_name.inspect}, content_hash=#{content_hash.inspect}, source=#{source.inspect}"
 
     mode = options[:mode]
     mode_suffix = mode ? "_#{mode}" : ""
